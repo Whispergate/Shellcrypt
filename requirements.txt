@@ -4,3 +4,4 @@ argparse
 pyfiglet
 lznt1
 pyyaml
+Pillow
